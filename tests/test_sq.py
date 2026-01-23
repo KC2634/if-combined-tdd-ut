@@ -1,4 +1,5 @@
 import unittest 
+from roots import sq_num
 
 class SmokeTest(unittest.TestCase):
     def test2_and2(self):
@@ -6,3 +7,10 @@ class SmokeTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class TestSquare(unittest.TestCase):
+    def test_root_of0(self):
+        self.assertEqual(sq_num(0),0)
+
+if __name__ == "__main__":
+    unittest.main()    
